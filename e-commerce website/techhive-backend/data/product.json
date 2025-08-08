@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "UltraBook Pro",
+    "price": 75000,
+    "image": "images/laptop.png"
+  },
+  {
+    "id": 2,
+    "name": "SmartX Phone",
+    "price": 35000,
+    "image": "images/smartphone.png"
+  },
+  {
+    "id": 3,
+    "name": "NoiseBeats Headphones",
+    "price": 5000,
+    "image": "images/headphones.png"
+  }
+]

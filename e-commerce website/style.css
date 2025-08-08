@@ -1,0 +1,130 @@
+/* Reset and Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd166;
+}
+
+/* Main Content */
+main {
+  padding: 2rem;
+}
+
+/* Product Grid */
+.products {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Product Card */
+.product {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.product h3 {
+  color: #023e8a;
+  font-size: 1.2rem;
+}
+
+.product p {
+  color: #555;
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+/* Button */
+button {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+/* Cart Section */
+.cart {
+  margin-top: 3rem;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.cart h2 {
+  color: #023e8a;
+}
+
+.cart ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cart ul li {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 3rem;
+}

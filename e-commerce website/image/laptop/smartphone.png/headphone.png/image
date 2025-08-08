@@ -1,0 +1,6 @@
+<div class="product">
+  <img src="images/smartphone.png" alt="Smartphone" width="150">
+  <h3>SmartX Phone</h3>
+  <p>₹35,000</p>
+  <button>Add to Cart</button>
+</div>

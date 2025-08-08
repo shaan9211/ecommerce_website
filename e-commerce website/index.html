@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechHive - Electronics & Gadgets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>TechHive</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#" id="cart-icon">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Featured Electronics</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="images/laptop.png" alt="Laptop">
+        <h3>UltraBook Pro</h3>
+        <p>₹75,000</p>
+        <button onclick="addToCart('UltraBook Pro', 75000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/smartphone.png" alt="Smartphone">
+        <h3>SmartX Phone</h3>
+        <p>₹35,000</p>
+        <button onclick="addToCart('SmartX Phone', 35000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/headphones.png" alt="Headphones">
+        <h3>NoiseBeats Headphones</h3>
+        <p>₹5,000</p>
+        <button onclick="addToCart('NoiseBeats Headphones', 5000)">Add to Cart</button>
+      </div>
+
+    </div>
+    
+    <section class="cart" id="cart">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p id="total">Total: ₹0</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 TechHive. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
